@@ -1,6 +1,6 @@
 # Duplicate Asset Detector
 
-<img width="1920" height="1080" alt="Duplicate-Thumb" src="https://github.com/user-attachments/assets/464cfa03-1352-4cc6-9a31-d56ad0e76d6e" />
+<img width="1920" height="1080" alt="03_Duplicate_Asset_Detector" src="https://github.com/user-attachments/assets/573ceb9f-25e2-4d58-9177-5e4690a81983" />
 
 Professional duplicate asset detection plugin for **Unreal Engine**.
 
